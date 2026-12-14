@@ -4,13 +4,93 @@
   "graph": {},
   "nodes": [
     {
+      "label": "v2.test.mjs",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_v2_test",
+      "community": 1,
+      "norm_label": "v2.test.mjs"
+    },
+    {
+      "label": "html",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "tests_v2_test_html",
+      "community": 1,
+      "norm_label": "html"
+    },
+    {
+      "label": "src",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "tests_v2_test_src",
+      "community": 1,
+      "norm_label": "src"
+    },
+    {
+      "label": "lines",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "tests_v2_test_lines",
+      "community": 1,
+      "norm_label": "lines"
+    },
+    {
+      "label": "grab()",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "tests_v2_test_grab",
+      "community": 1,
+      "norm_label": "grab()"
+    },
+    {
+      "label": "load()",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "tests_v2_test_load",
+      "community": 1,
+      "norm_label": "load()"
+    },
+    {
+      "label": "plain()",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "tests_v2_test_plain",
+      "community": 1,
+      "norm_label": "plain()"
+    },
+    {
+      "label": "car()",
+      "file_type": "code",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "tests_v2_test_car",
+      "community": 1,
+      "norm_label": "car()"
+    },
+    {
       "label": "unlock.js",
       "file_type": "code",
       "source_file": "unlock.js",
       "source_location": "L1",
       "_origin": "ast",
       "id": "unlock",
-      "community": 1,
+      "community": 0,
       "norm_label": "unlock.js"
     },
     {
@@ -20,7 +100,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "unlock_idbdo",
-      "community": 1,
+      "community": 0,
       "norm_label": "idbdo()"
     },
     {
@@ -55,6 +135,87 @@
     }
   ],
   "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_car",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_grab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_lines",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_load",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_plain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_v2_test",
+      "target": "tests_v2_test_src",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "source_file": "tests/v2.test.mjs",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "tests_v2_test_load",
+      "target": "tests_v2_test_grab",
+      "confidence_score": 0.5
+    },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -130,5 +291,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7851dbda0e5f112e51c0de30e40919620042e81d"
+  "built_at_commit": "596c17bb6581ba991ba82e83f7378cab5739fccf"
 }
